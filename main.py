@@ -15,7 +15,7 @@ def solve(raw):
     return str(total) + "\n"
 
 
-files = list(Path("/input").glob("*.in"))
+files = [file for file in Path("/input").glob("*.in") if file.is_file()]
 if files:
     output = Path("/output")
     output.mkdir(parents=True, exist_ok=True)
